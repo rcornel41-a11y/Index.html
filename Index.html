@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Project</title>
+
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background:#f4f4f4;
+      margin:0;
+      padding:0;
+    }
+
+    header{
+      background:#4a90e2;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    .container{
+      padding:20px;
+    }
+
+    .card{
+      background:white;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 2px 5px rgba(0,0,0,0.1);
+      margin-bottom:20px;
+    }
+
+    button{
+      background:#4a90e2;
+      color:white;
+      border:none;
+      padding:10px 20px;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    button:hover{
+      background:#357abd;
+    }
+
+    #message{
+      margin-top:15px;
+      font-weight:bold;
+      color:green;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Portfolio </h1>
+    <p>Rica Cornel </p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>About Me</h2>
+    </div>
+
+    <div class="card">
+      <h2>Interactive Button</h2>
+
+      <button onclick="showMessage()">
+        Click Me
+      </button>
+
+      <p id="message"></p>
+    </div>
+
+  </div>
+
+  <script>
+    function showMessage(){
+      document.getElementById("message").innerHTML =
+      "Button is working successfully!";
+    }
+  </script>
+
+</body>
+</html>
